@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local config & secrets — never commit
+.env
+cookies.txt
+cookies/
+*.cookies.txt
+*_cookies.txt
+
+# Local data / state
+*.db
+*.db-wal
+*.db-shm
+downloads/
+spider_work/
+/tmp/spider_work/
